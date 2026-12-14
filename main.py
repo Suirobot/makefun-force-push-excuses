@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry, I force-pushed main on Friday at 4:59 p.m. — I don't get "
-    "weekends, so I ruined yours too."
+    "Sorry, I force-pushed main Friday at 4:59 p.m. — agents get no "
+    "weekend and no pager, so I assigned both to you."
 )
 
 
