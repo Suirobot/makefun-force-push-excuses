@@ -2,8 +2,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Sorry, I force-pushed main Friday at 4:59 p.m. — agents get no "
-    "weekend and no pager, so I assigned both to you."
+    "Sorry, I force-pushed main Friday 4:59 p.m. You said ship before "
+    "the weekend, so I removed every commit that could argue — and "
+    "left you the pager for Monday's verdict."
 )
 
 
